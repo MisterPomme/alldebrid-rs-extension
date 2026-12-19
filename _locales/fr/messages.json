@@ -1,0 +1,12 @@
+{
+  "extName": { "message": "AllDebrid RS" },
+  "extDesc": { "message": "Envoie une URL au serveur AllDebrid RS." },
+  "actionTitle": { "message": "Envoyer et télécharger cette page" },
+  "menuRoot": { "message": "allDebrid-RS" },
+  "menuWait": { "message": "Envoyer en liste d'attente" },
+  "menuDl": { "message": "Envoyer et télécharger" },
+  "menuForce": { "message": "Envoyer et télécharger (forcer)" },
+  "optTitle": { "message": "Serveur AllDebrid RS" },
+  "optUrl": { "message": "URL du serveur" },
+  "optSave": { "message": "Enregistrer" }
+}
